@@ -1,1 +1,1 @@
-# women-s-cricket-stats-2026
+# womens-cricket-stats-2026
